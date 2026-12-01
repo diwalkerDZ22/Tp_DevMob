@@ -13,13 +13,14 @@ export const Colors = {
   dark: {
     primary: '#e67e22',
     onPrimary: '#ffffff',
-    header: '#1a252f',
+    header: '#343434',
     onHeader: '#ffffff',
+    footer: '#343434',
     background: '#121212',
     card: '#1e1e1e',
     text: '#f1f1f1',
     textMuted: '#a0a0a0',
-    border: '#333333',
+    border: '#565656',
   },
 };
 
